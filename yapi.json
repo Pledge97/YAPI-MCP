@@ -1,0 +1,361 @@
+[
+  {
+    "v": 8,
+    "name": "yapi",
+    "folders": [],
+    "requests": [
+      {
+        "v": "14",
+        "endpoint": "https://onepiece-doc.voiceads.cn/api/project/get",
+        "name": "获取指定项目基本信息",
+        "params": [
+          {
+            "key": "id",
+            "value": "77",
+            "active": true,
+            "description": "项目id"
+          }
+        ],
+        "headers": [],
+        "method": "GET",
+        "auth": {
+          "authType": "inherit",
+          "authActive": true
+        },
+        "preRequestScript": "",
+        "testScript": "",
+        "body": {
+          "contentType": null,
+          "body": null
+        },
+        "requestVariables": [],
+        "responses": {}
+      },
+      {
+        "v": "14",
+        "endpoint": "https://onepiece-doc.voiceads.cn/api/interface/add_cat",
+        "name": "新建接口分类",
+        "params": [],
+        "headers": [],
+        "method": "POST",
+        "auth": {
+          "authType": "inherit",
+          "authActive": true
+        },
+        "preRequestScript": "",
+        "testScript": "",
+        "body": {
+          "contentType": "application/json",
+          "body": "{\n    \"name\": \"test\",\n    \"desc\": \"1\",\n    \"project_id\": \"77\"\n}"
+        },
+        "requestVariables": [],
+        "responses": {}
+      },
+      {
+        "v": "14",
+        "name": "获取项目接口信息，包含接口目录与目录内的所有接口",
+        "method": "GET",
+        "endpoint": "https://onepiece-doc.voiceads.cn/api/interface/list_menu",
+        "params": [
+          {
+            "key": "project_id",
+            "value": "77",
+            "active": true,
+            "description": "项目id"
+          }
+        ],
+        "headers": [],
+        "preRequestScript": "",
+        "testScript": "",
+        "auth": {
+          "authType": "inherit",
+          "authActive": true
+        },
+        "body": {
+          "contentType": "application/json",
+          "body": ""
+        },
+        "requestVariables": [],
+        "responses": {}
+      },
+      {
+        "v": "14",
+        "name": "查看指定接口",
+        "method": "GET",
+        "endpoint": "https://onepiece-doc.voiceads.cn/api/interface/get",
+        "params": [
+          {
+            "key": "id",
+            "value": "104",
+            "active": true,
+            "description": "接口id"
+          }
+        ],
+        "headers": [],
+        "preRequestScript": "",
+        "testScript": "",
+        "auth": {
+          "authType": "inherit",
+          "authActive": true
+        },
+        "body": {
+          "contentType": "application/json",
+          "body": "{\n  \"name\": \"玫瑰\",\n  \"location\": \"地上\"\n}\n"
+        },
+        "requestVariables": [],
+        "responses": {}
+      },
+      {
+        "v": "14",
+        "endpoint": "https://onepiece-doc.voiceads.cn/api/interface/add",
+        "name": "新增接口",
+        "params": [],
+        "headers": [],
+        "method": "POST",
+        "auth": {
+          "authType": "inherit",
+          "authActive": true
+        },
+        "preRequestScript": "",
+        "testScript": "",
+        "body": {
+          "contentType": "application/json",
+          "body": "{\n    \"method\": \"GET\",\n    \"catid\": \"126\",\n    \"title\": \"test4\",\n    \"path\": \"/test4\",\n    \"project_id\": \"77\"\n}"
+        },
+        "requestVariables": [],
+        "responses": {}
+      },
+      {
+        "v": "14",
+        "endpoint": "https://onepiece-doc.voiceads.cn/api/interface/up",
+        "name": "编辑接口",
+        "params": [],
+        "headers": [],
+        "method": "POST",
+        "auth": {
+          "authType": "inherit",
+          "authActive": true
+        },
+        "preRequestScript": "",
+        "testScript": "",
+        "body": {
+          "contentType": "application/json",
+          "body": "{\n    \"req_query\": [\n        {\n            \"name\": \"query1\",\n            \"required\": \"1\",\n            \"example\": \"1\",\n            \"desc\": \"备注111\"\n        },\n        {\n            \"name\": \"query2\",\n            \"required\": \"0\",\n            \"example\": \"2\",\n            \"desc\": \"备注2\"\n        }\n    ],\n    \"req_headers\": [\n        {\n            \"name\": \"EXANPLE_HEADER\",\n            \"value\": \"a/b/c\",\n            \"example\": \"a\",\n            \"desc\": \"3\"\n        }\n    ],\n    \"req_body_form\": [],\n  \"req_body_other\": \"{\\\"$schema\\\":\\\"ht\\tp://json-schema.org/draft-04/schema#\\\",\\\"type\\\":\\\"object\\\",\\\"properties\\\":{\\\"name\\\":{\\\"type\\\":\\\"string\\\"},\\\"required\\\":{\\\"type\\\":\\\"number\\\"},\\\"example\\\":{\\\"type\\\":\\\"boolean\\\"},\\\"desc\\\":{\\\"type\\\":\\\"integer\\\"}}}\",\n\"req_body_type\": \"json\",\n    \"title\": \"test3\",\n    \"catid\": \"126\",\n    \"path\": \"/test3\",\n    \"tag\": [],\n    \"status\": \"done\",\n    \"req_body_is_json_schema\": true,\n    \"res_body_is_json_schema\": true,\n    \"res_body_type\": \"json\",\n    \"res_body\": \"{\\\"$schema\\\":\\\"http://json-schema.org/draft-04/schema#\\\",\\\"type\\\":\\\"object\\\",\\\"properties\\\":{\\\"string\\\":{\\\"type\\\":\\\"string\\\",\\\"description\\\":\\\"备注\\\"},\\\"number\\\":{\\\"type\\\":\\\"number\\\"},\\\"array\\\":{\\\"type\\\":\\\"array\\\",\\\"items\\\":{\\\"type\\\":\\\"string\\\"}},\\\"object\\\":{\\\"type\\\":\\\"object\\\",\\\"properties\\\":{\\\"field_1\\\":{\\\"type\\\":\\\"string\\\"},\\\"field_2\\\":{\\\"type\\\":\\\"number\\\"}},\\\"required\\\":[\\\"field_1\\\",\\\"field_2\\\"]},\\\"project_id\\\":{\\\"type\\\":\\\"boolean\\\"},\\\"integer\\\":{\\\"type\\\":\\\"integer\\\"}},\\\"required\\\":[\\\"integer\\\"]}\",\n    \"switch_notice\": true,\n    \"api_opened\": false,\n    \"desc\": \"<p>接口备注</p>\\n\",\n    \"markdown\": \"接口备注\",\n    \"method\": \"GET\",\n    \"req_params\": [],\n    \"id\": \"1793\"\n}"
+        },
+        "requestVariables": [],
+        "responses": {}
+      },
+      {
+        "v": "14",
+        "endpoint": "https://onepiece-doc.voiceads.cn/api/interface/del_cat",
+        "name": "删除分类",
+        "params": [],
+        "headers": [],
+        "method": "POST",
+        "auth": {
+          "authType": "inherit",
+          "authActive": true
+        },
+        "preRequestScript": "",
+        "testScript": "",
+        "body": {
+          "contentType": "application/json",
+          "body": "{\n    \"catid\": 936\n}"
+        },
+        "requestVariables": [],
+        "responses": {}
+      },
+      {
+        "v": "14",
+        "endpoint": "https://onepiece-doc.voiceads.cn/api/interface/del",
+        "name": "删除接口",
+        "params": [],
+        "headers": [],
+        "method": "POST",
+        "auth": {
+          "authType": "inherit",
+          "authActive": true
+        },
+        "preRequestScript": "",
+        "testScript": "",
+        "body": {
+          "contentType": "application/json",
+          "body": "{\n    \"id\": 1793\n}"
+        },
+        "requestVariables": [],
+        "responses": {}
+      },
+      {
+        "v": "14",
+        "endpoint": "https://onepiece-doc.voiceads.cn/api/user/status",
+        "name": "获取账号信息",
+        "params": [],
+        "headers": [],
+        "method": "GET",
+        "auth": {
+          "authType": "inherit",
+          "authActive": true
+        },
+        "preRequestScript": "",
+        "testScript": "",
+        "body": {
+          "contentType": null,
+          "body": null
+        },
+        "requestVariables": [],
+        "responses": {}
+      },
+      {
+        "v": "14",
+        "endpoint": "https://onepiece-doc.voiceads.cn/api/user/login",
+        "name": "登录账号",
+        "params": [],
+        "headers": [],
+        "method": "POST",
+        "auth": {
+          "authType": "inherit",
+          "authActive": true
+        },
+        "preRequestScript": "",
+        "testScript": "",
+        "body": {
+          "contentType": "application/json",
+          "body": "{\n    \"email\": \"onepiece@iflytek.com\",\n    \"password\": \"GJZRhKW!ffGr\"\n}"
+        },
+        "requestVariables": [],
+        "responses": {}
+      },
+      {
+        "v": "14",
+        "endpoint": "https://onepiece-doc.voiceads.cn/api/group/list",
+        "name": "查看所有项目的分组列表",
+        "params": [],
+        "headers": [],
+        "method": "GET",
+        "auth": {
+          "authType": "inherit",
+          "authActive": true
+        },
+        "preRequestScript": "",
+        "testScript": "",
+        "body": {
+          "contentType": null,
+          "body": null
+        },
+        "requestVariables": [],
+        "responses": {}
+      },
+      {
+        "v": "14",
+        "endpoint": "https://onepiece-doc.voiceads.cn/api/group/get",
+        "name": "查看指定项目分组的基本信息",
+        "params": [
+          {
+            "key": "id",
+            "value": "42",
+            "active": true,
+            "description": "分组id"
+          }
+        ],
+        "headers": [],
+        "method": "GET",
+        "auth": {
+          "authType": "inherit",
+          "authActive": true
+        },
+        "preRequestScript": "",
+        "testScript": "",
+        "body": {
+          "contentType": null,
+          "body": null
+        },
+        "requestVariables": [],
+        "responses": {}
+      },
+      {
+        "v": "14",
+        "endpoint": "https://onepiece-doc.voiceads.cn/api/project/list",
+        "name": "分页查看指定项目分组内包含的项目",
+        "params": [
+          {
+            "key": "group_id",
+            "value": "42",
+            "active": true,
+            "description": "分组id"
+          },
+          {
+            "key": "page",
+            "value": "1",
+            "active": true,
+            "description": ""
+          },
+          {
+            "key": "limit",
+            "value": "10",
+            "active": true,
+            "description": ""
+          }
+        ],
+        "headers": [],
+        "method": "GET",
+        "auth": {
+          "authType": "inherit",
+          "authActive": true
+        },
+        "preRequestScript": "",
+        "testScript": "",
+        "body": {
+          "contentType": null,
+          "body": null
+        },
+        "requestVariables": [],
+        "responses": {}
+      },
+      {
+        "v": "14",
+        "endpoint": "https://onepiece-doc.voiceads.cn/api/interface/list_cat?page=1&limit=20&catid=401",
+        "name": "分页查看指定目录下的接口列表",
+        "params": [
+          {
+            "key": "page",
+            "value": "1",
+            "active": true,
+            "description": ""
+          },
+          {
+            "key": "limit",
+            "value": "20",
+            "active": true,
+            "description": ""
+          },
+          {
+            "key": "catid",
+            "value": "401",
+            "active": true,
+            "description": "接口目录id"
+          }
+        ],
+        "headers": [],
+        "method": "GET",
+        "auth": {
+          "authType": "inherit",
+          "authActive": true
+        },
+        "preRequestScript": "",
+        "testScript": "",
+        "body": {
+          "contentType": null,
+          "body": null
+        },
+        "requestVariables": [],
+        "responses": {}
+      }
+    ],
+    "headers": [],
+    "auth": {
+      "authType": "none",
+      "authActive": true
+    },
+    "_ref_id": "coll_mocp6q91_f6774432-8add-4bd1-91ef-b24d958256b1"
+  }
+]

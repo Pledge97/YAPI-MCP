@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__yapi-mcp__yapi_group_get",
+      "mcp__yapi-mcp__yapi_project_list",
+      "mcp__yapi-mcp__yapi_project_get",
+      "mcp__yapi-mcp__yapi_cat_add",
+      "mcp__yapi-mcp__yapi_interface_add",
+      "mcp__yapi-mcp__yapi_interface_get",
+      "mcp__yapi-mcp__yapi_interface_list_cat",
+      "mcp__yapi-mcp__yapi_interface_list_menu",
+      "mcp__yapi-mcp__yapi_interface_update",
+      "mcp__yapi-mcp__yapi_interface_delete",
+      "mcp__yapi-mcp__yapi_cat_delete"
+    ]
+  }
+}

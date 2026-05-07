@@ -1,0 +1,27 @@
+{
+  "name": "yapi-mcp",
+  "version": "1.0.0",
+  "description": "YApi MCP server for AI-assisted API documentation management",
+  "type": "module",
+  "bin": {
+    "yapi-mcp": "./dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.3",
+    "@types/node": "^22.15.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
