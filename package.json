@@ -1,6 +1,9 @@
 {
-  "name": "yapi-mcp",
+  "name": "@pledge__/yapi-mcp",
   "version": "1.0.0",
+   "publishConfig": {
+    "access": "public"
+  },
   "description": "YApi MCP server for AI-assisted API documentation management",
   "type": "module",
   "bin": {
