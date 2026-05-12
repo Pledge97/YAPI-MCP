@@ -11,7 +11,7 @@ YApi MCP server — 通过 AI 助手管理 YApi 接口文档。
   "mcpServers": {
     "yapi": {
       "command": "npx",
-      "args": ["-y", "yapi-mcp"],
+      "args": ["-y", "@pledge__/yapi-mcp"],
       "env": {
         "YAPI_BASE_URL": "https://your-yapi-server.com",
         "YAPI_EMAIL": "your@email.com",
