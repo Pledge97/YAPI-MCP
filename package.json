@@ -1,6 +1,6 @@
 {
   "name": "@pledge__/yapi-mcp",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "YApi MCP server — manage YApi API documentation through AI assistants like Claude, Cursor, and other MCP clients.",
   "keywords": [
     "mcp",
